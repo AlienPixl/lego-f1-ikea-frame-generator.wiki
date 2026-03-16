@@ -1,5 +1,3 @@
-# Print & Assembly Instructions
-
 ## Print Instructions
 
 1. Print the exported PDF at **100% scale** — do not scale to fit page

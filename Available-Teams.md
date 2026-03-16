@@ -1,20 +1,18 @@
-# Available Teams
-
 All currently available team designs. More teams coming soon.
 
 ---
 
 | | Team |
 |---|---|
-| ![Red Bull](https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/red-bull.png) | Red Bull Racing |
-| ![Ferrari](https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/ferrari.png) | Scuderia Ferrari |
-| ![Mercedes](https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/mercedes.png) | Mercedes-AMG Petronas |
-| ![McLaren](https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/mclaren.png) | McLaren F1 Team |
-| ![Aston Martin](https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/aston-martin.png) | Aston Martin Aramco |
-| ![Alpine](https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/alpine.png) | BWT Alpine F1 |
-| ![Haas](https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/haas.png) | MoneyGram Haas F1 |
-| ![Williams](https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/williams.png) | Williams Racing |
-| ![RB](https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/rb.png) | Visa Cash App RB |
-| ![Kick Sauber](https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/kick-sauber.png) | Kick Sauber |
-| ![Audi](https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/audi.png) | Audi Revolut F1 Team |
-| ![F1 Academy](https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/academy.png) | F1 Academy |
+| <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/red-bull.png" width="60"> | Red Bull Racing |
+| <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/ferrari.png" width="60"> | Scuderia Ferrari |
+| <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/mercedes.png" width="60"> | Mercedes-AMG Petronas |
+| <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/mclaren.png" width="60"> | McLaren F1 Team |
+| <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/aston-martin.png" width="60"> | Aston Martin Aramco |
+| <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/alpine.png" width="60"> | BWT Alpine F1 |
+| <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/haas.png" width="60"> | MoneyGram Haas F1 |
+| <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/williams.png" width="60"> | Williams Racing |
+| <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/rb.png" width="60"> | Visa Cash App RB |
+| <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/kick-sauber.png" width="60"> | Kick Sauber |
+| <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/audi.png" width="60"> | Audi Revolut F1 Team |
+| <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/academy.png" width="60"> | F1 Academy |

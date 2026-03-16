@@ -1,5 +1,3 @@
-# Submit a Design
-
 Want to contribute a new team background design? Follow the steps below.
 
 ---
