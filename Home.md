@@ -2,7 +2,12 @@
 
 Welcome to the documentation for the **LEGO F1 IKEA Frame Generator**.
 
----
+<p align="center">
+
+<p align="center">
+  <img src="../lego-f1-ikea-frame-generator/assets/images/preview.png" alt="Preview of the final product" width="480" style="margin: 0 10px;" />
+</p>
+
 
 ## Pages
 
