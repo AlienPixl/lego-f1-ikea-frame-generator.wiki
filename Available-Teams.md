@@ -16,3 +16,4 @@ All currently available team designs. More teams coming soon.
 | <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/kick-sauber.png" width="60"> | Kick Sauber |
 | <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/audi.png" width="60"> | Audi Revolut F1 Team |
 | <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/academy.png" width="60"> | F1 Academy |
+| <img src="https://raw.githubusercontent.com/AlienPixl/lego-f1-ikea-frame-generator/main/assets/previews/apex.png" width="60"> | Expensify APXGP |
